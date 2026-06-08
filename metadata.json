@@ -1,0 +1,6 @@
+{
+  "name": "Flock - Community Platform",
+  "description": "A minimal, modern community platform for creators and educators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

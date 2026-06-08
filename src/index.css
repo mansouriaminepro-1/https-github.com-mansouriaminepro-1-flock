@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-flock-bg: #F4F3F0;
+  --color-flock-card: #FFFFFF;
+  --color-flock-text: #111111;
+  --color-flock-muted: #666666;
+  --color-flock-border: #111111;
+  --color-flock-accent: #111111;
+  --color-flock-success: #16A34A;
+}
+
+body {
+  background-color: var(--color-flock-bg);
+  color: var(--color-flock-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for an elegant feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-flock-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-flock-muted);
+}
